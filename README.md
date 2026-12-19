@@ -1,6 +1,6 @@
 # AI job-hunt agents
 
-[![Available on Agensi](https://img.shields.io/badge/Agensi-WordPress%20Developer%20Job%20Hunter-21759b)](AGENSI_URL)
+[![Available on Agensi](https://img.shields.io/badge/Agensi-WordPress%20Developer%20Job%20Hunter-21759b)](https://www.agensi.io/skills/wordpress-developer-job-hunter-find-verify-wp-jobs)
 
 Two [Claude Code](https://claude.com/claude-code) subagents that look for developer jobs every morning, check each one at its source, rank them against the candidate's profile and draft applications. They never send anything: the human reads the report and decides.
 
@@ -19,11 +19,11 @@ Install it in Claude Code by copying the folder to `~/.claude/skills/`, then ask
 
 ### On the Agensi marketplace
 
-The skill is also listed on [Agensi](AGENSI_URL), a marketplace for SKILL.md skills, as a free listing. Every listing there passes a security scan and a review by a person before it goes live. Through Agensi it works in Claude Code, Cursor, Codex CLI, VS Code Copilot and other agents without copying any files: connect the agent to Agensi once, then ask it to use the skill.
+The skill is also listed on [Agensi](https://www.agensi.io/skills/wordpress-developer-job-hunter-find-verify-wp-jobs), a marketplace for SKILL.md skills, as a free listing. Every listing there passes a security scan and a review by a person before it goes live. Through Agensi it works in Claude Code, Cursor, Codex CLI, VS Code Copilot and other agents without copying any files: connect the agent to Agensi once, then ask it to use the skill.
 
-- Listing: AGENSI_URL
+- Listing: https://www.agensi.io/skills/wordpress-developer-job-hunter-find-verify-wp-jobs
 - Price: free
-- Listed: LISTED_DATE
+- Listed: 19 December 2026
 
 ![A report from the WordPress developer job hunter: eleven jobs reviewed and skipped with reasons, and a hidden instruction for AI tools found in a job post and ignored](docs/wordpress-job-hunter-report.png)
 
