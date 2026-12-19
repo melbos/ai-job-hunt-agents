@@ -83,6 +83,10 @@ You can also call the agents in a normal Claude Code session ("find me WordPress
 - Keeping the facts about the candidate in one file, with a "never claim" list, is what keeps drafts honest.
 - Hidden prompt injection in job posts is real and common. Treating every fetched page as data is not optional.
 
+## Other AI projects
+
+- [Lesson video agent](https://github.com/melbos/lesson-video-agent): turns a lesson script into a draft Learn WordPress lesson video with slides, highlighted code, captions and local AI narration (Kokoro), then evaluates its own output by transcribing the audio back to text and checking the code highlights.
+
 ## License
 
 MIT
