@@ -4,6 +4,17 @@ Two [Claude Code](https://claude.com/claude-code) subagents that look for develo
 
 I built this for my own job search and run it every weekday. It searches job boards, company career pages, Upwork (through its MCP server) and job-related email (through the Gmail MCP connector), and writes a short report with the best match of the day.
 
+## WordPress developer job hunter skill
+
+[`skills/wordpress-developer-job-hunter`](skills/wordpress-developer-job-hunter/) is the same approach as a portable [SKILL.md](https://agentskills.io/) skill, specialised for WordPress and PHP developers. It works in Claude Code and other agents that support skills. Unlike the subagents, it needs no MCP servers: mail and Upwork are optional.
+
+- WordPress-specific sources: the WordPress.org jobs board, Post Status, Automattic, WordPress VIP partner agencies and other WordPress companies, plus remote job APIs and optional regional boards
+- Reads each post for its real WordPress stack (custom plugins, blocks, WooCommerce, multisite, headless, VIP) and its real location rule
+- Sets up a profile on first run, using only what the developer says
+- Reports instructions hidden in job posts for AI tools, and never follows them
+
+Install it in Claude Code by copying the folder to `~/.claude/skills/`, then ask: "Run the WordPress developer job hunter".
+
 ## What it does
 
 ```
@@ -62,6 +73,7 @@ You can also call the agents in a normal Claude Code session ("find me WordPress
 | `agents/upwork-job-hunter.md` | Upwork-only search with client pay-history checks |
 | `scripts/daily-check.sh` | Non-interactive daily run with a tool allowlist |
 | `scripts/local.job-hunt.daily.plist.example` | launchd schedule for weekdays at 09:00 |
+| `skills/wordpress-developer-job-hunter/` | The same approach as a portable SKILL.md skill for WordPress developers |
 | `templates/` | Profile, application tracker and seen-jobs log |
 
 ## Lessons learned
