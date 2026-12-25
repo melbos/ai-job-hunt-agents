@@ -11,8 +11,9 @@ day=$(date +%F)
 out="reports/$day.md"
 tmp="reports/.$day.tmp"
 
-# Read access to the job-hunt folder and agent files; edits only to the two tracking files.
-allowed="Read($JOB_HUNT_DIR/**),Read(~/.claude/agents/**),Edit($JOB_HUNT_DIR/seen.md),Edit($JOB_HUNT_DIR/applications.md),Edit($JOB_HUNT_DIR/upwork-seen.md),WebSearch,WebFetch"
+# Read access to the job-hunt folder and agent files; edits only to the tracking files.
+# JOB_HUNT_DIR must be an absolute path. The extra slash is needed: in permission rules, //path is absolute.
+allowed="Read(/$JOB_HUNT_DIR/**),Read(~/.claude/agents/**),Edit(/$JOB_HUNT_DIR/seen.md),Edit(/$JOB_HUNT_DIR/applications.md),Edit(/$JOB_HUNT_DIR/upwork-seen.md),WebSearch,WebFetch"
 allowed+=",mcp__upwork__upwork__list_accounts,mcp__upwork__upwork__get_tool_help,mcp__upwork__upwork__find_jobs,mcp__upwork__upwork__get_freelancer_dashboard,mcp__upwork__upwork__list_freelancer_proposals"
 allowed+=",mcp__claude_ai_Gmail__search_threads,mcp__claude_ai_Gmail__get_thread"
 

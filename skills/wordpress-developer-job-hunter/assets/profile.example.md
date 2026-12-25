@@ -48,4 +48,8 @@ Skip: office-only outside your region, closed or 60+ day old posts, pay under yo
 
 - Must have: main work matches your skills, hourly, 3+ months or ongoing
 - Minimum rate: e.g. $30/hr
+- Rate to offer: e.g. $40/hr
+- Hours available: e.g. full time, or 10 hours a week
+- CV without contact details, for Upwork: file name
+- Portfolio projects to highlight, and what each one shows: e.g. "My plugin: custom tables, REST API"
 - Suggested queries: e.g. "WordPress multisite", "custom WordPress plugin", "headless WordPress"

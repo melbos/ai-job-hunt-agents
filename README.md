@@ -13,6 +13,7 @@ I built this for my own job search and run it every morning. It searches job boa
 - WordPress-specific sources: the WordPress.org jobs board, Post Status, Automattic, WordPress VIP partner agencies and other WordPress companies, plus remote job APIs and optional regional boards
 - Reads each post for its real WordPress stack (custom plugins, blocks, WooCommerce, multisite, headless, VIP) and its real location rule
 - Sets up a profile on first run, using only what the developer says
+- For freelancers with an Upwork tool: checks the client's hiring record, usual pay, post age and Connects cost, and drafts proposals that follow Upwork's contact rules
 - Reports instructions hidden in job posts for AI tools, and never follows them
 
 Install it in Claude Code by copying the folder to `~/.claude/skills/`, then ask: "Run the WordPress developer job hunter".
