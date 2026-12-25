@@ -46,6 +46,10 @@ Replace `wordpress` with the developer's keywords.
 - Croatia: MojPosao https://www.mojposao.hr/, Posao.hr https://www.posao.hr/, HZZ https://burzarada.hzz.hr/
 - Other countries: ask the developer for their national boards and add them here or in `profile.md`.
 
+## LinkedIn
+
+- Job alert emails and one web search, never by opening LinkedIn pages. See `linkedin.md`.
+
 ## Freelance (only if the profile asks for it)
 
 - Upwork, only through an Upwork tool or connector, never by scraping
